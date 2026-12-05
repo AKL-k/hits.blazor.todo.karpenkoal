@@ -7,10 +7,5 @@
         public string? Description { get; set; }
         public DateTime? CreatedDate { get; set; }
         public DateTime? FinishDate { get; set; }
-
-
-
-
-
     }
 }
